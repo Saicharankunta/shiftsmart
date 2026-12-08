@@ -1,0 +1,5 @@
+numpy
+langgraph
+langchain-core
+langchain-groq
+# or: langchain-openai / langchain-anthropic

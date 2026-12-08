@@ -1,0 +1,413 @@
+{
+  "weekly": [
+    {
+      "week": 1,
+      "requests": 1907,
+      "fill_rate_pct": 83.7,
+      "on_time_pct": 61.5,
+      "cancelled_pct": 15.7,
+      "revenue_rs": 189553,
+      "active_customers": 1468
+    },
+    {
+      "week": 2,
+      "requests": 3260,
+      "fill_rate_pct": 71.9,
+      "on_time_pct": 41.6,
+      "cancelled_pct": 26.9,
+      "revenue_rs": 278075,
+      "active_customers": 2296
+    },
+    {
+      "week": 3,
+      "requests": 4061,
+      "fill_rate_pct": 72.8,
+      "on_time_pct": 42.8,
+      "cancelled_pct": 26.3,
+      "revenue_rs": 353164,
+      "active_customers": 2856
+    },
+    {
+      "week": 4,
+      "requests": 5180,
+      "fill_rate_pct": 72.8,
+      "on_time_pct": 40.1,
+      "cancelled_pct": 26.4,
+      "revenue_rs": 451495,
+      "active_customers": 3681
+    },
+    {
+      "week": 5,
+      "requests": 6015,
+      "fill_rate_pct": 77.2,
+      "on_time_pct": 46.5,
+      "cancelled_pct": 22.1,
+      "revenue_rs": 553145,
+      "active_customers": 4214
+    },
+    {
+      "week": 6,
+      "requests": 6912,
+      "fill_rate_pct": 81.5,
+      "on_time_pct": 50.1,
+      "cancelled_pct": 18.0,
+      "revenue_rs": 673364,
+      "active_customers": 4830
+    },
+    {
+      "week": 7,
+      "requests": 8056,
+      "fill_rate_pct": 83.5,
+      "on_time_pct": 53.3,
+      "cancelled_pct": 15.8,
+      "revenue_rs": 805562,
+      "active_customers": 5625
+    },
+    {
+      "week": 8,
+      "requests": 9151,
+      "fill_rate_pct": 85.1,
+      "on_time_pct": 55.1,
+      "cancelled_pct": 14.0,
+      "revenue_rs": 936698,
+      "active_customers": 6314
+    },
+    {
+      "week": 9,
+      "requests": 10357,
+      "fill_rate_pct": 86.6,
+      "on_time_pct": 58.0,
+      "cancelled_pct": 12.8,
+      "revenue_rs": 1076481,
+      "active_customers": 7158
+    },
+    {
+      "week": 10,
+      "requests": 11710,
+      "fill_rate_pct": 87.9,
+      "on_time_pct": 60.7,
+      "cancelled_pct": 11.5,
+      "revenue_rs": 1227691,
+      "active_customers": 8108
+    },
+    {
+      "week": 11,
+      "requests": 12885,
+      "fill_rate_pct": 88.3,
+      "on_time_pct": 61.4,
+      "cancelled_pct": 11.1,
+      "revenue_rs": 1365502,
+      "active_customers": 8780
+    },
+    {
+      "week": 12,
+      "requests": 14068,
+      "fill_rate_pct": 89.1,
+      "on_time_pct": 61.8,
+      "cancelled_pct": 10.3,
+      "revenue_rs": 1505458,
+      "active_customers": 9680
+    }
+  ],
+  "by_hour": [
+    {
+      "hour": 6,
+      "requests": 2173,
+      "on_time_pct": 7.4,
+      "lost_pct": 55.0
+    },
+    {
+      "hour": 7,
+      "requests": 4962,
+      "on_time_pct": 85.7,
+      "lost_pct": 3.7
+    },
+    {
+      "hour": 8,
+      "requests": 7932,
+      "on_time_pct": 57.8,
+      "lost_pct": 13.3
+    },
+    {
+      "hour": 9,
+      "requests": 8520,
+      "on_time_pct": 39.6,
+      "lost_pct": 20.8
+    },
+    {
+      "hour": 10,
+      "requests": 6557,
+      "on_time_pct": 47.8,
+      "lost_pct": 16.0
+    },
+    {
+      "hour": 11,
+      "requests": 5053,
+      "on_time_pct": 67.4,
+      "lost_pct": 7.4
+    },
+    {
+      "hour": 12,
+      "requests": 4768,
+      "on_time_pct": 79.1,
+      "lost_pct": 5.3
+    },
+    {
+      "hour": 13,
+      "requests": 4680,
+      "on_time_pct": 82.9,
+      "lost_pct": 3.1
+    },
+    {
+      "hour": 14,
+      "requests": 4563,
+      "on_time_pct": 93.8,
+      "lost_pct": 0.7
+    },
+    {
+      "hour": 15,
+      "requests": 4390,
+      "on_time_pct": 88.2,
+      "lost_pct": 2.6
+    },
+    {
+      "hour": 16,
+      "requests": 5274,
+      "on_time_pct": 78.0,
+      "lost_pct": 6.0
+    },
+    {
+      "hour": 17,
+      "requests": 8056,
+      "on_time_pct": 52.6,
+      "lost_pct": 14.7
+    },
+    {
+      "hour": 18,
+      "requests": 9763,
+      "on_time_pct": 27.5,
+      "lost_pct": 28.6
+    },
+    {
+      "hour": 19,
+      "requests": 8994,
+      "on_time_pct": 23.9,
+      "lost_pct": 31.2
+    },
+    {
+      "hour": 20,
+      "requests": 5487,
+      "on_time_pct": 42.6,
+      "lost_pct": 17.9
+    },
+    {
+      "hour": 21,
+      "requests": 2390,
+      "on_time_pct": 59.1,
+      "lost_pct": 28.6
+    }
+  ],
+  "by_zone": [
+    {
+      "zone_name": "Electronic City",
+      "requests": 3315,
+      "on_time_pct": 46.3,
+      "lost_pct": 17.6,
+      "avg_arrival_min": 12.8,
+      "utilisation_pct": 67.5,
+      "revenue_rs": 329994,
+      "worker_cost_rs": 393750,
+      "contribution_margin_pct": -19.3
+    },
+    {
+      "zone_name": "Bellandur",
+      "requests": 4960,
+      "on_time_pct": 52.0,
+      "lost_pct": 17.9,
+      "avg_arrival_min": 11.6,
+      "utilisation_pct": 68.9,
+      "revenue_rs": 487662,
+      "worker_cost_rs": 556500,
+      "contribution_margin_pct": -14.1
+    },
+    {
+      "zone_name": "Sarjapur Road",
+      "requests": 4564,
+      "on_time_pct": 54.5,
+      "lost_pct": 14.0,
+      "avg_arrival_min": 11.2,
+      "utilisation_pct": 67.0,
+      "revenue_rs": 469953,
+      "worker_cost_rs": 561750,
+      "contribution_margin_pct": -19.5
+    },
+    {
+      "zone_name": "HSR Layout",
+      "requests": 6100,
+      "on_time_pct": 60.9,
+      "lost_pct": 12.8,
+      "avg_arrival_min": 9.7,
+      "utilisation_pct": 67.7,
+      "revenue_rs": 639292,
+      "worker_cost_rs": 729750,
+      "contribution_margin_pct": -14.1
+    },
+    {
+      "zone_name": "Hebbal",
+      "requests": 3446,
+      "on_time_pct": 61.0,
+      "lost_pct": 10.5,
+      "avg_arrival_min": 10.2,
+      "utilisation_pct": 66.2,
+      "revenue_rs": 369642,
+      "worker_cost_rs": 446250,
+      "contribution_margin_pct": -20.7
+    },
+    {
+      "zone_name": "Whitefield",
+      "requests": 5887,
+      "on_time_pct": 61.8,
+      "lost_pct": 10.0,
+      "avg_arrival_min": 9.9,
+      "utilisation_pct": 69.9,
+      "revenue_rs": 634376,
+      "worker_cost_rs": 719250,
+      "contribution_margin_pct": -13.4
+    },
+    {
+      "zone_name": "Koramangala",
+      "requests": 6605,
+      "on_time_pct": 64.1,
+      "lost_pct": 10.0,
+      "avg_arrival_min": 9.4,
+      "utilisation_pct": 69.4,
+      "revenue_rs": 710561,
+      "worker_cost_rs": 798000,
+      "contribution_margin_pct": -12.3
+    },
+    {
+      "zone_name": "JP Nagar",
+      "requests": 4357,
+      "on_time_pct": 64.8,
+      "lost_pct": 10.2,
+      "avg_arrival_min": 9.2,
+      "utilisation_pct": 69.3,
+      "revenue_rs": 467011,
+      "worker_cost_rs": 525000,
+      "contribution_margin_pct": -12.4
+    },
+    {
+      "zone_name": "Indiranagar",
+      "requests": 5159,
+      "on_time_pct": 67.4,
+      "lost_pct": 9.8,
+      "avg_arrival_min": 8.6,
+      "utilisation_pct": 68.5,
+      "revenue_rs": 558872,
+      "worker_cost_rs": 630000,
+      "contribution_margin_pct": -12.7
+    },
+    {
+      "zone_name": "Marathahalli",
+      "requests": 4627,
+      "on_time_pct": 67.6,
+      "lost_pct": 8.6,
+      "avg_arrival_min": 9.2,
+      "utilisation_pct": 67.8,
+      "revenue_rs": 507769,
+      "worker_cost_rs": 588000,
+      "contribution_margin_pct": -15.8
+    }
+  ],
+  "first_visit_retention": [
+    {
+      "first_experience": "1 on time (<=10 min)",
+      "customers": 7536,
+      "rebooked_within_30d_pct": 82.0
+    },
+    {
+      "first_experience": "2 late (>10 min)",
+      "customers": 4584,
+      "rebooked_within_30d_pct": 67.4
+    },
+    {
+      "first_experience": "3 not served",
+      "customers": 3109,
+      "rebooked_within_30d_pct": 51.3
+    }
+  ],
+  "top_decile_monthly": [
+    {
+      "decile": 1,
+      "min_orders": 5,
+      "avg_orders": 7.0,
+      "customers": 1821
+    },
+    {
+      "decile": 5,
+      "min_orders": 2,
+      "avg_orders": 2.0,
+      "customers": 1821
+    },
+    {
+      "decile": 10,
+      "min_orders": 1,
+      "avg_orders": 1.0,
+      "customers": 1820
+    }
+  ],
+  "service_mix": [
+    {
+      "service_type": "Cleaning",
+      "requests": 51675,
+      "share_pct": 55.2,
+      "avg_rating": 4.53
+    },
+    {
+      "service_type": "Utensils",
+      "requests": 23317,
+      "share_pct": 24.9,
+      "avg_rating": 4.53
+    },
+    {
+      "service_type": "Laundry",
+      "requests": 11116,
+      "share_pct": 11.9,
+      "avg_rating": 4.53
+    },
+    {
+      "service_type": "Cooking prep",
+      "requests": 7454,
+      "share_pct": 8.0,
+      "avg_rating": 4.53
+    }
+  ],
+  "rating_vs_arrival": [
+    {
+      "arrival_bucket": "<=10 min",
+      "rated": 23231,
+      "avg_rating": 4.72
+    },
+    {
+      "arrival_bucket": "10-20 min",
+      "rated": 6716,
+      "avg_rating": 4.39
+    },
+    {
+      "arrival_bucket": ">20 min",
+      "rated": 5481,
+      "avg_rating": 3.9
+    }
+  ],
+  "repeat_gap": {
+    "customers_with_2plus": 16059,
+    "median_days": 5.8
+  },
+  "totals": {
+    "bookings": 93562,
+    "customers": 26822,
+    "workers": 335,
+    "first": "2026-09-07 06:08",
+    "last": "2026-11-29 21:58"
+  }
+}

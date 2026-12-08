@@ -1,0 +1,516 @@
+{
+  "summary": {
+    "mode": "oracle",
+    "questions": 50,
+    "execution_accuracy_pct": 100.0,
+    "by_difficulty": {
+      "easy": "16/16",
+      "medium": "19/19",
+      "hard": "15/15"
+    },
+    "questions_needing_repair_retry": 0,
+    "seconds": 2.0
+  },
+  "results": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "question": "How many booking requests are in the data?",
+      "gold_sql": "SELECT COUNT(*) FROM bookings",
+      "pred_sql": "SELECT COUNT(*) FROM bookings",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "question": "How many customers have signed up?",
+      "gold_sql": "SELECT COUNT(*) FROM customers",
+      "pred_sql": "SELECT COUNT(*) FROM customers",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "question": "How many workers are there in total?",
+      "gold_sql": "SELECT COUNT(*) FROM workers",
+      "pred_sql": "SELECT COUNT(*) FROM workers",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "question": "How many zones do we operate?",
+      "gold_sql": "SELECT COUNT(*) FROM zones",
+      "pred_sql": "SELECT COUNT(*) FROM zones",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "question": "How many bookings were cancelled by customers?",
+      "gold_sql": "SELECT COUNT(*) FROM bookings WHERE status='cancelled'",
+      "pred_sql": "SELECT COUNT(*) FROM bookings WHERE status='cancelled'",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 6,
+      "difficulty": "easy",
+      "question": "How many requests went unfulfilled because no worker was available?",
+      "gold_sql": "SELECT COUNT(*) FROM bookings WHERE status='unfulfilled'",
+      "pred_sql": "SELECT COUNT(*) FROM bookings WHERE status='unfulfilled'",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 7,
+      "difficulty": "easy",
+      "question": "What is the total revenue in rupees?",
+      "gold_sql": "SELECT SUM(price_rs) FROM bookings",
+      "pred_sql": "SELECT SUM(price_rs) FROM bookings",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 8,
+      "difficulty": "easy",
+      "question": "What is the average customer rating across all rated bookings?",
+      "gold_sql": "SELECT ROUND(AVG(rating),2) FROM bookings WHERE rating IS NOT NULL",
+      "pred_sql": "SELECT ROUND(AVG(rating),2) FROM bookings WHERE rating IS NOT NULL",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 9,
+      "difficulty": "easy",
+      "question": "What is the overall fill rate (percent of requests completed)?",
+      "gold_sql": "SELECT ROUND(100.0*SUM(status='completed')/COUNT(*),1) FROM bookings",
+      "pred_sql": "SELECT ROUND(100.0*SUM(status='completed')/COUNT(*),1) FROM bookings",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 10,
+      "difficulty": "easy",
+      "question": "What is the overall on-time rate, i.e. percent of all requests where a worker arrived within 10 minutes?",
+      "gold_sql": "SELECT ROUND(100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*),1) FROM bookings",
+      "pred_sql": "SELECT ROUND(100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*),1) FROM bookings",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "question": "What is the average arrival time in minutes for completed bookings?",
+      "gold_sql": "SELECT ROUND(AVG(arrival_minutes),1) FROM bookings WHERE status='completed'",
+      "pred_sql": "SELECT ROUND(AVG(arrival_minutes),1) FROM bookings WHERE status='completed'",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 12,
+      "difficulty": "easy",
+      "question": "How many bookings were made for each service type?",
+      "gold_sql": "SELECT service_type, COUNT(*) FROM bookings GROUP BY service_type",
+      "pred_sql": "SELECT service_type, COUNT(*) FROM bookings GROUP BY service_type",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 13,
+      "difficulty": "easy",
+      "question": "How many customers came from each acquisition channel?",
+      "gold_sql": "SELECT acquisition_channel, COUNT(*) FROM customers GROUP BY acquisition_channel",
+      "pred_sql": "SELECT acquisition_channel, COUNT(*) FROM customers GROUP BY acquisition_channel",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 14,
+      "difficulty": "easy",
+      "question": "What was the total worker cost (shift pay) in rupees?",
+      "gold_sql": "SELECT SUM(pay_rs) FROM shifts",
+      "pred_sql": "SELECT SUM(pay_rs) FROM shifts",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 15,
+      "difficulty": "easy",
+      "question": "What is the longest arrival time ever recorded for a completed booking?",
+      "gold_sql": "SELECT MAX(arrival_minutes) FROM bookings WHERE status='completed'",
+      "pred_sql": "SELECT MAX(arrival_minutes) FROM bookings WHERE status='completed'",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 16,
+      "difficulty": "easy",
+      "question": "How many booking requests were made in November 2026?",
+      "gold_sql": "SELECT COUNT(*) FROM bookings WHERE substr(created_at,1,7)='2026-11'",
+      "pred_sql": "SELECT COUNT(*) FROM bookings WHERE substr(created_at,1,7)='2026-11'",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "question": "What is the on-time rate for each zone? Show zone name and percentage.",
+      "gold_sql": "SELECT z.zone_name, ROUND(100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*),1) FROM bookings b JOIN zones z USING(zone_id) GROUP BY z.zone_name",
+      "pred_sql": "SELECT z.zone_name, ROUND(100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*),1) FROM bookings b JOIN zones z USING(zone_id) GROUP BY z.zone_name",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 18,
+      "difficulty": "medium",
+      "question": "Which zone had the lowest on-time rate in November 2026?",
+      "gold_sql": "SELECT z.zone_name FROM bookings b JOIN zones z USING(zone_id) WHERE substr(created_at,1,7)='2026-11' GROUP BY z.zone_name ORDER BY 1.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*) ASC LIMIT 1",
+      "pred_sql": "SELECT z.zone_name FROM bookings b JOIN zones z USING(zone_id) WHERE substr(created_at,1,7)='2026-11' GROUP BY z.zone_name ORDER BY 1.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*) ASC LIMIT 1",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "question": "Show the number of requests and on-time rate for each hour of the day.",
+      "gold_sql": "SELECT hour_of_day, COUNT(*), ROUND(100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*),1) FROM bookings GROUP BY hour_of_day",
+      "pred_sql": "SELECT hour_of_day, COUNT(*), ROUND(100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*),1) FROM bookings GROUP BY hour_of_day",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 20,
+      "difficulty": "medium",
+      "question": "Which hour of the day has the most booking requests?",
+      "gold_sql": "SELECT hour_of_day FROM bookings GROUP BY hour_of_day ORDER BY COUNT(*) DESC LIMIT 1",
+      "pred_sql": "SELECT hour_of_day FROM bookings GROUP BY hour_of_day ORDER BY COUNT(*) DESC LIMIT 1",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 21,
+      "difficulty": "medium",
+      "question": "Which hour of the day has the worst on-time rate (hours with at least 1000 requests)?",
+      "gold_sql": "SELECT hour_of_day FROM bookings GROUP BY hour_of_day HAVING COUNT(*)>=1000 ORDER BY 1.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*) ASC LIMIT 1",
+      "pred_sql": "SELECT hour_of_day FROM bookings GROUP BY hour_of_day HAVING COUNT(*)>=1000 ORDER BY 1.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*) ASC LIMIT 1",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 22,
+      "difficulty": "medium",
+      "question": "What is the cancellation rate during the evening peak (hours 17 to 20)?",
+      "gold_sql": "SELECT ROUND(100.0*SUM(status='cancelled')/COUNT(*),1) FROM bookings WHERE hour_of_day BETWEEN 17 AND 20",
+      "pred_sql": "SELECT ROUND(100.0*SUM(status='cancelled')/COUNT(*),1) FROM bookings WHERE hour_of_day BETWEEN 17 AND 20",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 23,
+      "difficulty": "medium",
+      "question": "What is the total revenue by zone, highest first?",
+      "gold_sql": "SELECT z.zone_name, SUM(price_rs) AS rev FROM bookings b JOIN zones z USING(zone_id) GROUP BY z.zone_name ORDER BY rev DESC",
+      "pred_sql": "SELECT z.zone_name, SUM(price_rs) AS rev FROM bookings b JOIN zones z USING(zone_id) GROUP BY z.zone_name ORDER BY rev DESC",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 24,
+      "difficulty": "medium",
+      "question": "How many workers does each zone have?",
+      "gold_sql": "SELECT z.zone_name, COUNT(*) FROM workers w JOIN zones z USING(zone_id) GROUP BY z.zone_name",
+      "pred_sql": "SELECT z.zone_name, COUNT(*) FROM workers w JOIN zones z USING(zone_id) GROUP BY z.zone_name",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 25,
+      "difficulty": "medium",
+      "question": "What is worker utilisation (busy minutes as a percent of shift minutes) for each zone?",
+      "gold_sql": "SELECT z.zone_name, ROUND(100.0*SUM(busy_minutes)/SUM((end_hour-start_hour)*60.0),1) FROM shifts s JOIN zones z USING(zone_id) GROUP BY z.zone_name",
+      "pred_sql": "SELECT z.zone_name, ROUND(100.0*SUM(busy_minutes)/SUM((end_hour-start_hour)*60.0),1) FROM shifts s JOIN zones z USING(zone_id) GROUP BY z.zone_name",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 26,
+      "difficulty": "medium",
+      "question": "What is the average rating for each service type?",
+      "gold_sql": "SELECT service_type, ROUND(AVG(rating),2) FROM bookings GROUP BY service_type",
+      "pred_sql": "SELECT service_type, ROUND(AVG(rating),2) FROM bookings GROUP BY service_type",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 27,
+      "difficulty": "medium",
+      "question": "What is the average rating for completed bookings that arrived within 10 minutes versus later than 10 minutes?",
+      "gold_sql": "SELECT arrival_minutes<=10 AS on_time, ROUND(AVG(rating),2) FROM bookings WHERE status='completed' GROUP BY on_time",
+      "pred_sql": "SELECT arrival_minutes<=10 AS on_time, ROUND(AVG(rating),2) FROM bookings WHERE status='completed' GROUP BY on_time",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 28,
+      "difficulty": "medium",
+      "question": "How many requests did each zone receive on weekends (Saturday and Sunday)?",
+      "gold_sql": "SELECT z.zone_name, COUNT(*) FROM bookings b JOIN zones z USING(zone_id) WHERE strftime('%w', substr(created_at,1,10)) IN ('0','6') GROUP BY z.zone_name",
+      "pred_sql": "SELECT z.zone_name, COUNT(*) FROM bookings b JOIN zones z USING(zone_id) WHERE strftime('%w', substr(created_at,1,10)) IN ('0','6') GROUP BY z.zone_name",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 29,
+      "difficulty": "medium",
+      "question": "What is the fill rate for each service type?",
+      "gold_sql": "SELECT service_type, ROUND(100.0*SUM(status='completed')/COUNT(*),1) FROM bookings GROUP BY service_type",
+      "pred_sql": "SELECT service_type, ROUND(100.0*SUM(status='completed')/COUNT(*),1) FROM bookings GROUP BY service_type",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 30,
+      "difficulty": "medium",
+      "question": "How many new customers signed up each month?",
+      "gold_sql": "SELECT substr(signup_date,1,7), COUNT(*) FROM customers GROUP BY substr(signup_date,1,7)",
+      "pred_sql": "SELECT substr(signup_date,1,7), COUNT(*) FROM customers GROUP BY substr(signup_date,1,7)",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 31,
+      "difficulty": "medium",
+      "question": "What is the monthly revenue?",
+      "gold_sql": "SELECT substr(created_at,1,7), SUM(price_rs) FROM bookings GROUP BY substr(created_at,1,7)",
+      "pred_sql": "SELECT substr(created_at,1,7), SUM(price_rs) FROM bookings GROUP BY substr(created_at,1,7)",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 32,
+      "difficulty": "medium",
+      "question": "Which 5 workers completed the most bookings? Show worker id and count.",
+      "gold_sql": "SELECT worker_id, COUNT(*) AS n FROM bookings WHERE status='completed' GROUP BY worker_id ORDER BY n DESC, worker_id LIMIT 5",
+      "pred_sql": "SELECT worker_id, COUNT(*) AS n FROM bookings WHERE status='completed' GROUP BY worker_id ORDER BY n DESC, worker_id LIMIT 5",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 33,
+      "difficulty": "medium",
+      "question": "What is the average arrival time in minutes for completed bookings in each zone?",
+      "gold_sql": "SELECT z.zone_name, ROUND(AVG(arrival_minutes),1) FROM bookings b JOIN zones z USING(zone_id) WHERE status='completed' GROUP BY z.zone_name",
+      "pred_sql": "SELECT z.zone_name, ROUND(AVG(arrival_minutes),1) FROM bookings b JOIN zones z USING(zone_id) WHERE status='completed' GROUP BY z.zone_name",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 34,
+      "difficulty": "medium",
+      "question": "How many bookings were completed between 6 AM and 7 AM (hour 6) and how many were lost?",
+      "gold_sql": "SELECT SUM(status='completed'), SUM(status<>'completed') FROM bookings WHERE hour_of_day=6",
+      "pred_sql": "SELECT SUM(status='completed'), SUM(status<>'completed') FROM bookings WHERE hour_of_day=6",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 35,
+      "difficulty": "medium",
+      "question": "What percent of completed bookings took more than 20 minutes to arrive?",
+      "gold_sql": "SELECT ROUND(100.0*SUM(arrival_minutes>20)/COUNT(*),1) FROM bookings WHERE status='completed'",
+      "pred_sql": "SELECT ROUND(100.0*SUM(arrival_minutes>20)/COUNT(*),1) FROM bookings WHERE status='completed'",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 36,
+      "difficulty": "hard",
+      "question": "What is the contribution margin percent (revenue minus worker cost, over revenue) for each zone in November 2026?",
+      "gold_sql": "WITH r AS (SELECT zone_id, SUM(price_rs) rev FROM bookings WHERE substr(created_at,1,7)='2026-11' GROUP BY zone_id), c AS (SELECT zone_id, SUM(pay_rs) cost FROM shifts WHERE substr(shift_date,1,7)='2026-11' GROUP BY zone_id) SELECT z.zone_name, ROUND(100.0*(rev-cost)/rev,1) FROM r JOIN c USING(zone_id) JOIN zones z USING(zone_id)",
+      "pred_sql": "WITH r AS (SELECT zone_id, SUM(price_rs) rev FROM bookings WHERE substr(created_at,1,7)='2026-11' GROUP BY zone_id), c AS (SELECT zone_id, SUM(pay_rs) cost FROM shifts WHERE substr(shift_date,1,7)='2026-11' GROUP BY zone_id) SELECT z.zone_name, ROUND(100.0*(rev-cost)/rev,1) FROM r JOIN c USING(zone_id) JOIN zones z USING(zone_id)",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 37,
+      "difficulty": "hard",
+      "question": "Show the weekly trend of on-time rate, where week 1 starts on 2026-09-07.",
+      "gold_sql": "SELECT CAST((julianday(substr(created_at,1,10))-julianday('2026-09-07'))/7 AS INT)+1 AS week, ROUND(100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*),1) FROM bookings GROUP BY week",
+      "pred_sql": "SELECT CAST((julianday(substr(created_at,1,10))-julianday('2026-09-07'))/7 AS INT)+1 AS week, ROUND(100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*),1) FROM bookings GROUP BY week",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 38,
+      "difficulty": "hard",
+      "question": "For each zone, which hour of the day has the worst on-time rate?",
+      "gold_sql": "WITH h AS (SELECT zone_id, hour_of_day, 1.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*) r FROM bookings GROUP BY zone_id, hour_of_day), k AS (SELECT zone_id, hour_of_day, ROW_NUMBER() OVER (PARTITION BY zone_id ORDER BY r ASC, hour_of_day) rn FROM h) SELECT z.zone_name, hour_of_day FROM k JOIN zones z USING(zone_id) WHERE rn=1",
+      "pred_sql": "WITH h AS (SELECT zone_id, hour_of_day, 1.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*) r FROM bookings GROUP BY zone_id, hour_of_day), k AS (SELECT zone_id, hour_of_day, ROW_NUMBER() OVER (PARTITION BY zone_id ORDER BY r ASC, hour_of_day) rn FROM h) SELECT z.zone_name, hour_of_day FROM k JOIN zones z USING(zone_id) WHERE rn=1",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 39,
+      "difficulty": "hard",
+      "question": "What percent of customers who signed up made at least one more booking after their first one?",
+      "gold_sql": "WITH c AS (SELECT customer_id, COUNT(*) n FROM bookings GROUP BY customer_id) SELECT ROUND(100.0*SUM(n>=2)/(SELECT COUNT(*) FROM customers),1) FROM c",
+      "pred_sql": "WITH c AS (SELECT customer_id, COUNT(*) n FROM bookings GROUP BY customer_id) SELECT ROUND(100.0*SUM(n>=2)/(SELECT COUNT(*) FROM customers),1) FROM c",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 40,
+      "difficulty": "hard",
+      "question": "Among customers whose first booking was on time versus late (completed but over 10 minutes), what share booked again within 30 days? Only first bookings before 2026-11-01.",
+      "gold_sql": "WITH f AS (SELECT b.* FROM bookings b JOIN (SELECT customer_id, MIN(booking_id) fid FROM bookings GROUP BY customer_id) x ON b.booking_id=x.fid WHERE b.status='completed' AND b.created_at<'2026-11-01') SELECT f.arrival_minutes<=10 AS first_on_time, ROUND(100.0*SUM(EXISTS(SELECT 1 FROM bookings n WHERE n.customer_id=f.customer_id AND n.created_at>f.created_at AND julianday(n.created_at)-julianday(f.created_at)<=30))/COUNT(*),1) FROM f GROUP BY first_on_time",
+      "pred_sql": "WITH f AS (SELECT b.* FROM bookings b JOIN (SELECT customer_id, MIN(booking_id) fid FROM bookings GROUP BY customer_id) x ON b.booking_id=x.fid WHERE b.status='completed' AND b.created_at<'2026-11-01') SELECT f.arrival_minutes<=10 AS first_on_time, ROUND(100.0*SUM(EXISTS(SELECT 1 FROM bookings n WHERE n.customer_id=f.customer_id AND n.created_at>f.created_at AND julianday(n.created_at)-julianday(f.created_at)<=30))/COUNT(*),1) FROM f GROUP BY first_on_time",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 41,
+      "difficulty": "hard",
+      "question": "What is the median number of days between a customer's first and second completed booking?",
+      "gold_sql": "WITH o AS (SELECT customer_id, julianday(created_at) t, ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY created_at) rn FROM bookings WHERE status='completed'), g AS (SELECT b.t-a.t d FROM o a JOIN o b ON a.customer_id=b.customer_id AND a.rn=1 AND b.rn=2), s AS (SELECT d, ROW_NUMBER() OVER (ORDER BY d) rn, COUNT(*) OVER () c FROM g) SELECT ROUND(d,1) FROM s WHERE rn=(c+1)/2",
+      "pred_sql": "WITH o AS (SELECT customer_id, julianday(created_at) t, ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY created_at) rn FROM bookings WHERE status='completed'), g AS (SELECT b.t-a.t d FROM o a JOIN o b ON a.customer_id=b.customer_id AND a.rn=1 AND b.rn=2), s AS (SELECT d, ROW_NUMBER() OVER (ORDER BY d) rn, COUNT(*) OVER () c FROM g) SELECT ROUND(d,1) FROM s WHERE rn=(c+1)/2",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 42,
+      "difficulty": "hard",
+      "question": "How many completed bookings did the top 10% of customers by November 2026 order count make on average?",
+      "gold_sql": "WITH m AS (SELECT customer_id, COUNT(*) n FROM bookings WHERE status='completed' AND substr(created_at,1,7)='2026-11' GROUP BY customer_id), r AS (SELECT n, NTILE(10) OVER (ORDER BY n DESC) d FROM m) SELECT ROUND(AVG(n),1) FROM r WHERE d=1",
+      "pred_sql": "WITH m AS (SELECT customer_id, COUNT(*) n FROM bookings WHERE status='completed' AND substr(created_at,1,7)='2026-11' GROUP BY customer_id), r AS (SELECT n, NTILE(10) OVER (ORDER BY n DESC) d FROM m) SELECT ROUND(AVG(n),1) FROM r WHERE d=1",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 43,
+      "difficulty": "hard",
+      "question": "Which acquisition channel's customers have the highest average number of bookings per customer?",
+      "gold_sql": "SELECT c.acquisition_channel FROM customers c LEFT JOIN bookings b USING(customer_id) GROUP BY c.acquisition_channel ORDER BY 1.0*COUNT(b.booking_id)/COUNT(DISTINCT c.customer_id) DESC LIMIT 1",
+      "pred_sql": "SELECT c.acquisition_channel FROM customers c LEFT JOIN bookings b USING(customer_id) GROUP BY c.acquisition_channel ORDER BY 1.0*COUNT(b.booking_id)/COUNT(DISTINCT c.customer_id) DESC LIMIT 1",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 44,
+      "difficulty": "hard",
+      "question": "Week over week, how much did total requests grow in percent? Show week and growth.",
+      "gold_sql": "WITH w AS (SELECT CAST((julianday(substr(created_at,1,10))-julianday('2026-09-07'))/7 AS INT)+1 wk, COUNT(*) n FROM bookings GROUP BY wk) SELECT wk, ROUND(100.0*(n-LAG(n) OVER (ORDER BY wk))/LAG(n) OVER (ORDER BY wk),1) FROM w",
+      "pred_sql": "WITH w AS (SELECT CAST((julianday(substr(created_at,1,10))-julianday('2026-09-07'))/7 AS INT)+1 wk, COUNT(*) n FROM bookings GROUP BY wk) SELECT wk, ROUND(100.0*(n-LAG(n) OVER (ORDER BY wk))/LAG(n) OVER (ORDER BY wk),1) FROM w",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 45,
+      "difficulty": "hard",
+      "question": "In each zone, what share of November 2026 lost requests (cancelled or unfulfilled) happened in the evening peak hours 17-20?",
+      "gold_sql": "SELECT z.zone_name, ROUND(100.0*SUM(hour_of_day BETWEEN 17 AND 20)/COUNT(*),1) FROM bookings b JOIN zones z USING(zone_id) WHERE status IN ('cancelled','unfulfilled') AND substr(created_at,1,7)='2026-11' GROUP BY z.zone_name",
+      "pred_sql": "SELECT z.zone_name, ROUND(100.0*SUM(hour_of_day BETWEEN 17 AND 20)/COUNT(*),1) FROM bookings b JOIN zones z USING(zone_id) WHERE status IN ('cancelled','unfulfilled') AND substr(created_at,1,7)='2026-11' GROUP BY z.zone_name",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 46,
+      "difficulty": "hard",
+      "question": "What is revenue per worker-hour for each zone?",
+      "gold_sql": "WITH r AS (SELECT zone_id, SUM(price_rs) rev FROM bookings GROUP BY zone_id), h AS (SELECT zone_id, SUM(end_hour-start_hour) hrs FROM shifts GROUP BY zone_id) SELECT z.zone_name, ROUND(1.0*rev/hrs,1) FROM r JOIN h USING(zone_id) JOIN zones z USING(zone_id)",
+      "pred_sql": "WITH r AS (SELECT zone_id, SUM(price_rs) rev FROM bookings GROUP BY zone_id), h AS (SELECT zone_id, SUM(end_hour-start_hour) hrs FROM shifts GROUP BY zone_id) SELECT z.zone_name, ROUND(1.0*rev/hrs,1) FROM r JOIN h USING(zone_id) JOIN zones z USING(zone_id)",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 47,
+      "difficulty": "hard",
+      "question": "Which workers had average utilisation above 80% in November 2026? Return worker ids.",
+      "gold_sql": "SELECT worker_id FROM shifts WHERE substr(shift_date,1,7)='2026-11' GROUP BY worker_id HAVING SUM(busy_minutes)/SUM((end_hour-start_hour)*60.0) > 0.8",
+      "pred_sql": "SELECT worker_id FROM shifts WHERE substr(shift_date,1,7)='2026-11' GROUP BY worker_id HAVING SUM(busy_minutes)/SUM((end_hour-start_hour)*60.0) > 0.8",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 48,
+      "difficulty": "hard",
+      "question": "Compare the on-time rate of the morning peak (hours 8-10) and the evening peak (hours 17-20) for each zone.",
+      "gold_sql": "SELECT z.zone_name, ROUND(100.0*SUM(CASE WHEN hour_of_day BETWEEN 8 AND 10 THEN status='completed' AND arrival_minutes <= 10 END)/SUM(hour_of_day BETWEEN 8 AND 10),1), ROUND(100.0*SUM(CASE WHEN hour_of_day BETWEEN 17 AND 20 THEN status='completed' AND arrival_minutes <= 10 END)/SUM(hour_of_day BETWEEN 17 AND 20),1) FROM bookings b JOIN zones z USING(zone_id) GROUP BY z.zone_name",
+      "pred_sql": "SELECT z.zone_name, ROUND(100.0*SUM(CASE WHEN hour_of_day BETWEEN 8 AND 10 THEN status='completed' AND arrival_minutes <= 10 END)/SUM(hour_of_day BETWEEN 8 AND 10),1), ROUND(100.0*SUM(CASE WHEN hour_of_day BETWEEN 17 AND 20 THEN status='completed' AND arrival_minutes <= 10 END)/SUM(hour_of_day BETWEEN 17 AND 20),1) FROM bookings b JOIN zones z USING(zone_id) GROUP BY z.zone_name",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 49,
+      "difficulty": "hard",
+      "question": "How many customers placed 5 or more completed bookings in November 2026?",
+      "gold_sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM bookings WHERE status='completed' AND substr(created_at,1,7)='2026-11' GROUP BY customer_id HAVING COUNT(*)>=5)",
+      "pred_sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM bookings WHERE status='completed' AND substr(created_at,1,7)='2026-11' GROUP BY customer_id HAVING COUNT(*)>=5)",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    },
+    {
+      "id": 50,
+      "difficulty": "hard",
+      "question": "Which zone improved its on-time rate the most from September 2026 to November 2026, in percentage points?",
+      "gold_sql": "WITH m AS (SELECT zone_id, substr(created_at,1,7) mo, 100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*) r FROM bookings GROUP BY zone_id, mo) SELECT z.zone_name FROM m a JOIN m b ON a.zone_id=b.zone_id AND a.mo='2026-09' AND b.mo='2026-11' JOIN zones z ON z.zone_id=a.zone_id ORDER BY b.r-a.r DESC LIMIT 1",
+      "pred_sql": "WITH m AS (SELECT zone_id, substr(created_at,1,7) mo, 100.0*SUM(status='completed' AND arrival_minutes <= 10)/COUNT(*) r FROM bookings GROUP BY zone_id, mo) SELECT z.zone_name FROM m a JOIN m b ON a.zone_id=b.zone_id AND a.mo='2026-09' AND b.mo='2026-11' JOIN zones z ON z.zone_id=a.zone_id ORDER BY b.r-a.r DESC LIMIT 1",
+      "correct": true,
+      "error": "",
+      "retries": 0
+    }
+  ]
+}

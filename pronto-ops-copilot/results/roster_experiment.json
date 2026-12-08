@@ -1,0 +1,1612 @@
+{
+  "period": "weeks 9-12 (2026-11-02 .. 2026-11-29)",
+  "headcount_note": "identical worker count per zone per day in both arms",
+  "baseline": {
+    "bookings": 49020,
+    "fill_rate_pct": 88.1,
+    "sla_10min_pct_of_completed": 68.8,
+    "sla_10min_pct_of_requests": 60.6,
+    "cancelled_pct": 11.3,
+    "unfulfilled_pct": 0.6,
+    "avg_arrival_min": 10.0,
+    "utilisation_pct": 68.4,
+    "revenue_rs": 5175132,
+    "worker_cost_rs": 5948250,
+    "contribution_margin_pct": -14.9
+  },
+  "optimised": {
+    "bookings": 49020,
+    "fill_rate_pct": 91.4,
+    "sla_10min_pct_of_completed": 70.4,
+    "sla_10min_pct_of_requests": 64.3,
+    "cancelled_pct": 8.6,
+    "unfulfilled_pct": 0.0,
+    "avg_arrival_min": 9.4,
+    "utilisation_pct": 70.9,
+    "revenue_rs": 5368082,
+    "worker_cost_rs": 5948250,
+    "contribution_margin_pct": -10.8
+  },
+  "mixed_peak_shifts": {
+    "bookings": 49020,
+    "fill_rate_pct": 94.4,
+    "sla_10min_pct_of_completed": 78.0,
+    "sla_10min_pct_of_requests": 73.7,
+    "cancelled_pct": 5.4,
+    "unfulfilled_pct": 0.2,
+    "avg_arrival_min": 8.1,
+    "utilisation_pct": 79.3,
+    "revenue_rs": 5547580,
+    "worker_cost_rs": 5890514,
+    "contribution_margin_pct": -6.2
+  },
+  "by_zone": {
+    "HSR Layout": {
+      "baseline": {
+        "bookings": 6100,
+        "fill_rate_pct": 87.2,
+        "sla_10min_pct_of_completed": 69.8,
+        "sla_10min_pct_of_requests": 60.9,
+        "cancelled_pct": 12.2,
+        "unfulfilled_pct": 0.6,
+        "avg_arrival_min": 9.7,
+        "utilisation_pct": 67.7,
+        "revenue_rs": 639292,
+        "worker_cost_rs": 729750,
+        "contribution_margin_pct": -14.1
+      },
+      "optimised": {
+        "bookings": 6100,
+        "fill_rate_pct": 92.5,
+        "sla_10min_pct_of_completed": 72.4,
+        "sla_10min_pct_of_requests": 67.0,
+        "cancelled_pct": 7.5,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.7,
+        "utilisation_pct": 71.7,
+        "revenue_rs": 677586,
+        "worker_cost_rs": 729750,
+        "contribution_margin_pct": -7.7
+      },
+      "mixed_peak_shifts": {
+        "bookings": 6100,
+        "fill_rate_pct": 96.2,
+        "sla_10min_pct_of_completed": 84.4,
+        "sla_10min_pct_of_requests": 81.2,
+        "cancelled_pct": 3.7,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.8,
+        "utilisation_pct": 80.5,
+        "revenue_rs": 705406,
+        "worker_cost_rs": 724584,
+        "contribution_margin_pct": -2.7
+      }
+    },
+    "Koramangala": {
+      "baseline": {
+        "bookings": 6605,
+        "fill_rate_pct": 90.0,
+        "sla_10min_pct_of_completed": 71.2,
+        "sla_10min_pct_of_requests": 64.1,
+        "cancelled_pct": 9.3,
+        "unfulfilled_pct": 0.8,
+        "avg_arrival_min": 9.4,
+        "utilisation_pct": 69.4,
+        "revenue_rs": 710561,
+        "worker_cost_rs": 798000,
+        "contribution_margin_pct": -12.3
+      },
+      "optimised": {
+        "bookings": 6605,
+        "fill_rate_pct": 92.3,
+        "sla_10min_pct_of_completed": 70.9,
+        "sla_10min_pct_of_requests": 65.4,
+        "cancelled_pct": 7.7,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.2,
+        "utilisation_pct": 71.3,
+        "revenue_rs": 729201,
+        "worker_cost_rs": 798000,
+        "contribution_margin_pct": -9.4
+      },
+      "mixed_peak_shifts": {
+        "bookings": 6605,
+        "fill_rate_pct": 95.8,
+        "sla_10min_pct_of_completed": 82.0,
+        "sla_10min_pct_of_requests": 78.6,
+        "cancelled_pct": 4.0,
+        "unfulfilled_pct": 0.2,
+        "avg_arrival_min": 7.4,
+        "utilisation_pct": 79.8,
+        "revenue_rs": 756928,
+        "worker_cost_rs": 791700,
+        "contribution_margin_pct": -4.6
+      }
+    },
+    "Bellandur": {
+      "baseline": {
+        "bookings": 4960,
+        "fill_rate_pct": 82.1,
+        "sla_10min_pct_of_completed": 63.3,
+        "sla_10min_pct_of_requests": 52.0,
+        "cancelled_pct": 17.3,
+        "unfulfilled_pct": 0.6,
+        "avg_arrival_min": 11.6,
+        "utilisation_pct": 68.9,
+        "revenue_rs": 487662,
+        "worker_cost_rs": 556500,
+        "contribution_margin_pct": -14.1
+      },
+      "optimised": {
+        "bookings": 4960,
+        "fill_rate_pct": 87.4,
+        "sla_10min_pct_of_completed": 64.6,
+        "sla_10min_pct_of_requests": 56.5,
+        "cancelled_pct": 12.6,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 10.7,
+        "utilisation_pct": 73.4,
+        "revenue_rs": 519830,
+        "worker_cost_rs": 556500,
+        "contribution_margin_pct": -7.1
+      },
+      "mixed_peak_shifts": {
+        "bookings": 4960,
+        "fill_rate_pct": 91.8,
+        "sla_10min_pct_of_completed": 72.2,
+        "sla_10min_pct_of_requests": 66.3,
+        "cancelled_pct": 8.2,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.1,
+        "utilisation_pct": 83.4,
+        "revenue_rs": 545550,
+        "worker_cost_rs": 551544,
+        "contribution_margin_pct": -1.1
+      }
+    },
+    "Sarjapur Road": {
+      "baseline": {
+        "bookings": 4564,
+        "fill_rate_pct": 86.0,
+        "sla_10min_pct_of_completed": 63.4,
+        "sla_10min_pct_of_requests": 54.5,
+        "cancelled_pct": 13.4,
+        "unfulfilled_pct": 0.6,
+        "avg_arrival_min": 11.2,
+        "utilisation_pct": 67.0,
+        "revenue_rs": 469953,
+        "worker_cost_rs": 561750,
+        "contribution_margin_pct": -19.5
+      },
+      "optimised": {
+        "bookings": 4564,
+        "fill_rate_pct": 89.7,
+        "sla_10min_pct_of_completed": 64.4,
+        "sla_10min_pct_of_requests": 57.8,
+        "cancelled_pct": 10.3,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 10.4,
+        "utilisation_pct": 69.9,
+        "revenue_rs": 490199,
+        "worker_cost_rs": 561750,
+        "contribution_margin_pct": -14.6
+      },
+      "mixed_peak_shifts": {
+        "bookings": 4564,
+        "fill_rate_pct": 93.6,
+        "sla_10min_pct_of_completed": 72.0,
+        "sla_10min_pct_of_requests": 67.5,
+        "cancelled_pct": 6.2,
+        "unfulfilled_pct": 0.1,
+        "avg_arrival_min": 9.2,
+        "utilisation_pct": 79.7,
+        "revenue_rs": 511773,
+        "worker_cost_rs": 557718,
+        "contribution_margin_pct": -9.0
+      }
+    },
+    "Whitefield": {
+      "baseline": {
+        "bookings": 5887,
+        "fill_rate_pct": 90.0,
+        "sla_10min_pct_of_completed": 68.7,
+        "sla_10min_pct_of_requests": 61.8,
+        "cancelled_pct": 9.4,
+        "unfulfilled_pct": 0.6,
+        "avg_arrival_min": 9.9,
+        "utilisation_pct": 69.9,
+        "revenue_rs": 634376,
+        "worker_cost_rs": 719250,
+        "contribution_margin_pct": -13.4
+      },
+      "optimised": {
+        "bookings": 5887,
+        "fill_rate_pct": 92.7,
+        "sla_10min_pct_of_completed": 71.3,
+        "sla_10min_pct_of_requests": 66.0,
+        "cancelled_pct": 7.3,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.5,
+        "utilisation_pct": 72.0,
+        "revenue_rs": 653251,
+        "worker_cost_rs": 719250,
+        "contribution_margin_pct": -10.1
+      },
+      "mixed_peak_shifts": {
+        "bookings": 5887,
+        "fill_rate_pct": 94.8,
+        "sla_10min_pct_of_completed": 77.7,
+        "sla_10min_pct_of_requests": 73.6,
+        "cancelled_pct": 5.0,
+        "unfulfilled_pct": 0.2,
+        "avg_arrival_min": 8.4,
+        "utilisation_pct": 79.4,
+        "revenue_rs": 667670,
+        "worker_cost_rs": 712026,
+        "contribution_margin_pct": -6.6
+      }
+    },
+    "Marathahalli": {
+      "baseline": {
+        "bookings": 4627,
+        "fill_rate_pct": 91.4,
+        "sla_10min_pct_of_completed": 74.0,
+        "sla_10min_pct_of_requests": 67.6,
+        "cancelled_pct": 7.9,
+        "unfulfilled_pct": 0.7,
+        "avg_arrival_min": 9.2,
+        "utilisation_pct": 67.8,
+        "revenue_rs": 507769,
+        "worker_cost_rs": 588000,
+        "contribution_margin_pct": -15.8
+      },
+      "optimised": {
+        "bookings": 4627,
+        "fill_rate_pct": 93.2,
+        "sla_10min_pct_of_completed": 75.8,
+        "sla_10min_pct_of_requests": 70.7,
+        "cancelled_pct": 6.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.8,
+        "utilisation_pct": 69.2,
+        "revenue_rs": 517632,
+        "worker_cost_rs": 588000,
+        "contribution_margin_pct": -13.6
+      },
+      "mixed_peak_shifts": {
+        "bookings": 4627,
+        "fill_rate_pct": 95.6,
+        "sla_10min_pct_of_completed": 81.5,
+        "sla_10min_pct_of_requests": 77.9,
+        "cancelled_pct": 4.2,
+        "unfulfilled_pct": 0.2,
+        "avg_arrival_min": 7.9,
+        "utilisation_pct": 76.5,
+        "revenue_rs": 531844,
+        "worker_cost_rs": 583730,
+        "contribution_margin_pct": -9.8
+      }
+    },
+    "Indiranagar": {
+      "baseline": {
+        "bookings": 5159,
+        "fill_rate_pct": 90.2,
+        "sla_10min_pct_of_completed": 74.7,
+        "sla_10min_pct_of_requests": 67.4,
+        "cancelled_pct": 9.2,
+        "unfulfilled_pct": 0.6,
+        "avg_arrival_min": 8.6,
+        "utilisation_pct": 68.5,
+        "revenue_rs": 558872,
+        "worker_cost_rs": 630000,
+        "contribution_margin_pct": -12.7
+      },
+      "optimised": {
+        "bookings": 5159,
+        "fill_rate_pct": 92.9,
+        "sla_10min_pct_of_completed": 76.6,
+        "sla_10min_pct_of_requests": 71.2,
+        "cancelled_pct": 7.1,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.1,
+        "utilisation_pct": 70.6,
+        "revenue_rs": 575812,
+        "worker_cost_rs": 630000,
+        "contribution_margin_pct": -9.4
+      },
+      "mixed_peak_shifts": {
+        "bookings": 5159,
+        "fill_rate_pct": 95.1,
+        "sla_10min_pct_of_completed": 81.3,
+        "sla_10min_pct_of_requests": 77.4,
+        "cancelled_pct": 4.7,
+        "unfulfilled_pct": 0.2,
+        "avg_arrival_min": 7.3,
+        "utilisation_pct": 78.1,
+        "revenue_rs": 589542,
+        "worker_cost_rs": 625968,
+        "contribution_margin_pct": -6.2
+      }
+    },
+    "Electronic City": {
+      "baseline": {
+        "bookings": 3315,
+        "fill_rate_pct": 82.4,
+        "sla_10min_pct_of_completed": 56.2,
+        "sla_10min_pct_of_requests": 46.3,
+        "cancelled_pct": 17.4,
+        "unfulfilled_pct": 0.2,
+        "avg_arrival_min": 12.8,
+        "utilisation_pct": 67.5,
+        "revenue_rs": 329994,
+        "worker_cost_rs": 393750,
+        "contribution_margin_pct": -19.3
+      },
+      "optimised": {
+        "bookings": 3315,
+        "fill_rate_pct": 87.5,
+        "sla_10min_pct_of_completed": 60.5,
+        "sla_10min_pct_of_requests": 53.0,
+        "cancelled_pct": 12.5,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 11.3,
+        "utilisation_pct": 71.6,
+        "revenue_rs": 350124,
+        "worker_cost_rs": 393750,
+        "contribution_margin_pct": -12.5
+      },
+      "mixed_peak_shifts": {
+        "bookings": 3315,
+        "fill_rate_pct": 90.2,
+        "sla_10min_pct_of_completed": 66.0,
+        "sla_10min_pct_of_requests": 59.5,
+        "cancelled_pct": 9.1,
+        "unfulfilled_pct": 0.7,
+        "avg_arrival_min": 10.2,
+        "utilisation_pct": 80.7,
+        "revenue_rs": 360330,
+        "worker_cost_rs": 385350,
+        "contribution_margin_pct": -6.9
+      }
+    },
+    "JP Nagar": {
+      "baseline": {
+        "bookings": 4357,
+        "fill_rate_pct": 89.8,
+        "sla_10min_pct_of_completed": 72.2,
+        "sla_10min_pct_of_requests": 64.8,
+        "cancelled_pct": 9.6,
+        "unfulfilled_pct": 0.6,
+        "avg_arrival_min": 9.2,
+        "utilisation_pct": 69.3,
+        "revenue_rs": 467011,
+        "worker_cost_rs": 525000,
+        "contribution_margin_pct": -12.4
+      },
+      "optimised": {
+        "bookings": 4357,
+        "fill_rate_pct": 91.7,
+        "sla_10min_pct_of_completed": 73.2,
+        "sla_10min_pct_of_requests": 67.1,
+        "cancelled_pct": 8.3,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.0,
+        "utilisation_pct": 70.8,
+        "revenue_rs": 476951,
+        "worker_cost_rs": 525000,
+        "contribution_margin_pct": -10.1
+      },
+      "mixed_peak_shifts": {
+        "bookings": 4357,
+        "fill_rate_pct": 94.5,
+        "sla_10min_pct_of_completed": 79.3,
+        "sla_10min_pct_of_requests": 74.9,
+        "cancelled_pct": 5.4,
+        "unfulfilled_pct": 0.1,
+        "avg_arrival_min": 7.9,
+        "utilisation_pct": 78.9,
+        "revenue_rs": 492185,
+        "worker_cost_rs": 517524,
+        "contribution_margin_pct": -5.1
+      }
+    },
+    "Hebbal": {
+      "baseline": {
+        "bookings": 3446,
+        "fill_rate_pct": 89.5,
+        "sla_10min_pct_of_completed": 68.2,
+        "sla_10min_pct_of_requests": 61.0,
+        "cancelled_pct": 9.9,
+        "unfulfilled_pct": 0.6,
+        "avg_arrival_min": 10.2,
+        "utilisation_pct": 66.2,
+        "revenue_rs": 369642,
+        "worker_cost_rs": 446250,
+        "contribution_margin_pct": -20.7
+      },
+      "optimised": {
+        "bookings": 3446,
+        "fill_rate_pct": 91.6,
+        "sla_10min_pct_of_completed": 68.8,
+        "sla_10min_pct_of_requests": 63.0,
+        "cancelled_pct": 8.4,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 10.0,
+        "utilisation_pct": 67.7,
+        "revenue_rs": 377496,
+        "worker_cost_rs": 446250,
+        "contribution_margin_pct": -18.2
+      },
+      "mixed_peak_shifts": {
+        "bookings": 3446,
+        "fill_rate_pct": 93.5,
+        "sla_10min_pct_of_completed": 75.2,
+        "sla_10min_pct_of_requests": 70.4,
+        "cancelled_pct": 5.6,
+        "unfulfilled_pct": 0.8,
+        "avg_arrival_min": 8.9,
+        "utilisation_pct": 75.4,
+        "revenue_rs": 386352,
+        "worker_cost_rs": 440370,
+        "contribution_margin_pct": -14.0
+      }
+    }
+  },
+  "by_hour": {
+    "6": {
+      "baseline": {
+        "bookings": 1128,
+        "fill_rate_pct": 44.8,
+        "sla_10min_pct_of_completed": 16.2,
+        "sla_10min_pct_of_requests": 7.3,
+        "cancelled_pct": 55.2,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 23.1,
+        "utilisation_pct": null,
+        "revenue_rs": 61153,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 1128,
+        "fill_rate_pct": 99.6,
+        "sla_10min_pct_of_completed": 93.1,
+        "sla_10min_pct_of_requests": 92.6,
+        "cancelled_pct": 0.4,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.1,
+        "utilisation_pct": null,
+        "revenue_rs": 135611,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 1128,
+        "fill_rate_pct": 80.2,
+        "sla_10min_pct_of_completed": 64.3,
+        "sla_10min_pct_of_requests": 51.6,
+        "cancelled_pct": 19.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 11.5,
+        "utilisation_pct": null,
+        "revenue_rs": 109579,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "7": {
+      "baseline": {
+        "bookings": 2621,
+        "fill_rate_pct": 98.3,
+        "sla_10min_pct_of_completed": 90.4,
+        "sla_10min_pct_of_requests": 88.9,
+        "cancelled_pct": 1.7,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.4,
+        "utilisation_pct": null,
+        "revenue_rs": 309627,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 2621,
+        "fill_rate_pct": 97.9,
+        "sla_10min_pct_of_completed": 89.3,
+        "sla_10min_pct_of_requests": 87.5,
+        "cancelled_pct": 2.1,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.5,
+        "utilisation_pct": null,
+        "revenue_rs": 308848,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 2621,
+        "fill_rate_pct": 91.1,
+        "sla_10min_pct_of_completed": 71.5,
+        "sla_10min_pct_of_requests": 65.1,
+        "cancelled_pct": 8.9,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.3,
+        "utilisation_pct": null,
+        "revenue_rs": 287332,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "8": {
+      "baseline": {
+        "bookings": 4126,
+        "fill_rate_pct": 91.0,
+        "sla_10min_pct_of_completed": 70.8,
+        "sla_10min_pct_of_requests": 64.4,
+        "cancelled_pct": 9.0,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.5,
+        "utilisation_pct": null,
+        "revenue_rs": 450097,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 4126,
+        "fill_rate_pct": 89.9,
+        "sla_10min_pct_of_completed": 64.6,
+        "sla_10min_pct_of_requests": 58.1,
+        "cancelled_pct": 10.1,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 10.3,
+        "utilisation_pct": null,
+        "revenue_rs": 444275,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 4126,
+        "fill_rate_pct": 95.1,
+        "sla_10min_pct_of_completed": 78.5,
+        "sla_10min_pct_of_requests": 74.6,
+        "cancelled_pct": 4.9,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.1,
+        "utilisation_pct": null,
+        "revenue_rs": 469673,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "9": {
+      "baseline": {
+        "bookings": 4533,
+        "fill_rate_pct": 83.3,
+        "sla_10min_pct_of_completed": 52.6,
+        "sla_10min_pct_of_requests": 43.8,
+        "cancelled_pct": 16.7,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 12.5,
+        "utilisation_pct": null,
+        "revenue_rs": 451423,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 4533,
+        "fill_rate_pct": 80.4,
+        "sla_10min_pct_of_completed": 40.6,
+        "sla_10min_pct_of_requests": 32.7,
+        "cancelled_pct": 19.6,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 14.3,
+        "utilisation_pct": null,
+        "revenue_rs": 434425,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 4533,
+        "fill_rate_pct": 95.9,
+        "sla_10min_pct_of_completed": 79.7,
+        "sla_10min_pct_of_requests": 76.4,
+        "cancelled_pct": 4.1,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 7.8,
+        "utilisation_pct": null,
+        "revenue_rs": 518839,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "10": {
+      "baseline": {
+        "bookings": 3422,
+        "fill_rate_pct": 88.4,
+        "sla_10min_pct_of_completed": 60.7,
+        "sla_10min_pct_of_requests": 53.6,
+        "cancelled_pct": 11.6,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 11.0,
+        "utilisation_pct": null,
+        "revenue_rs": 361765,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 3422,
+        "fill_rate_pct": 84.5,
+        "sla_10min_pct_of_completed": 51.2,
+        "sla_10min_pct_of_requests": 43.3,
+        "cancelled_pct": 15.5,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 12.4,
+        "utilisation_pct": null,
+        "revenue_rs": 346328,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 3422,
+        "fill_rate_pct": 95.9,
+        "sla_10min_pct_of_completed": 79.3,
+        "sla_10min_pct_of_requests": 76.0,
+        "cancelled_pct": 4.1,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.0,
+        "utilisation_pct": null,
+        "revenue_rs": 393675,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "11": {
+      "baseline": {
+        "bookings": 2691,
+        "fill_rate_pct": 95.5,
+        "sla_10min_pct_of_completed": 77.9,
+        "sla_10min_pct_of_requests": 74.5,
+        "cancelled_pct": 4.5,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.1,
+        "utilisation_pct": null,
+        "revenue_rs": 311124,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 2691,
+        "fill_rate_pct": 91.2,
+        "sla_10min_pct_of_completed": 67.3,
+        "sla_10min_pct_of_requests": 61.4,
+        "cancelled_pct": 8.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.7,
+        "utilisation_pct": null,
+        "revenue_rs": 297591,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 2691,
+        "fill_rate_pct": 95.2,
+        "sla_10min_pct_of_completed": 77.4,
+        "sla_10min_pct_of_requests": 73.7,
+        "cancelled_pct": 4.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.2,
+        "utilisation_pct": null,
+        "revenue_rs": 310493,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "12": {
+      "baseline": {
+        "bookings": 2494,
+        "fill_rate_pct": 97.7,
+        "sla_10min_pct_of_completed": 87.4,
+        "sla_10min_pct_of_requests": 85.4,
+        "cancelled_pct": 2.3,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.8,
+        "utilisation_pct": null,
+        "revenue_rs": 292875,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 2494,
+        "fill_rate_pct": 94.2,
+        "sla_10min_pct_of_completed": 77.8,
+        "sla_10min_pct_of_requests": 73.3,
+        "cancelled_pct": 5.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.1,
+        "utilisation_pct": null,
+        "revenue_rs": 282249,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 2494,
+        "fill_rate_pct": 93.9,
+        "sla_10min_pct_of_completed": 76.0,
+        "sla_10min_pct_of_requests": 71.4,
+        "cancelled_pct": 6.1,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.4,
+        "utilisation_pct": null,
+        "revenue_rs": 281730,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "13": {
+      "baseline": {
+        "bookings": 2482,
+        "fill_rate_pct": 98.8,
+        "sla_10min_pct_of_completed": 89.2,
+        "sla_10min_pct_of_requests": 88.2,
+        "cancelled_pct": 1.2,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.5,
+        "utilisation_pct": null,
+        "revenue_rs": 294623,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 2482,
+        "fill_rate_pct": 99.5,
+        "sla_10min_pct_of_completed": 93.7,
+        "sla_10min_pct_of_requests": 93.2,
+        "cancelled_pct": 0.5,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.0,
+        "utilisation_pct": null,
+        "revenue_rs": 296848,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 2482,
+        "fill_rate_pct": 92.2,
+        "sla_10min_pct_of_completed": 74.3,
+        "sla_10min_pct_of_requests": 68.5,
+        "cancelled_pct": 7.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.0,
+        "utilisation_pct": null,
+        "revenue_rs": 274865,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "14": {
+      "baseline": {
+        "bookings": 2359,
+        "fill_rate_pct": 99.6,
+        "sla_10min_pct_of_completed": 95.0,
+        "sla_10min_pct_of_requests": 94.6,
+        "cancelled_pct": 0.4,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 5.8,
+        "utilisation_pct": null,
+        "revenue_rs": 280558,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 2359,
+        "fill_rate_pct": 99.3,
+        "sla_10min_pct_of_completed": 94.2,
+        "sla_10min_pct_of_requests": 93.6,
+        "cancelled_pct": 0.7,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 5.9,
+        "utilisation_pct": null,
+        "revenue_rs": 279704,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 2359,
+        "fill_rate_pct": 93.3,
+        "sla_10min_pct_of_completed": 75.5,
+        "sla_10min_pct_of_requests": 70.4,
+        "cancelled_pct": 6.7,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.4,
+        "utilisation_pct": null,
+        "revenue_rs": 262699,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "15": {
+      "baseline": {
+        "bookings": 2326,
+        "fill_rate_pct": 99.1,
+        "sla_10min_pct_of_completed": 93.7,
+        "sla_10min_pct_of_requests": 92.9,
+        "cancelled_pct": 0.9,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.0,
+        "utilisation_pct": null,
+        "revenue_rs": 275626,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 2326,
+        "fill_rate_pct": 99.2,
+        "sla_10min_pct_of_completed": 94.2,
+        "sla_10min_pct_of_requests": 93.5,
+        "cancelled_pct": 0.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.0,
+        "utilisation_pct": null,
+        "revenue_rs": 275872,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 2326,
+        "fill_rate_pct": 94.2,
+        "sla_10min_pct_of_completed": 74.0,
+        "sla_10min_pct_of_requests": 69.6,
+        "cancelled_pct": 5.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.7,
+        "utilisation_pct": null,
+        "revenue_rs": 261755,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "16": {
+      "baseline": {
+        "bookings": 2774,
+        "fill_rate_pct": 97.8,
+        "sla_10min_pct_of_completed": 88.8,
+        "sla_10min_pct_of_requests": 86.9,
+        "cancelled_pct": 2.2,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.6,
+        "utilisation_pct": null,
+        "revenue_rs": 325371,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 2774,
+        "fill_rate_pct": 98.3,
+        "sla_10min_pct_of_completed": 92.6,
+        "sla_10min_pct_of_requests": 91.1,
+        "cancelled_pct": 1.7,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 6.2,
+        "utilisation_pct": null,
+        "revenue_rs": 326830,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 2774,
+        "fill_rate_pct": 93.8,
+        "sla_10min_pct_of_completed": 74.1,
+        "sla_10min_pct_of_requests": 69.5,
+        "cancelled_pct": 6.2,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 8.7,
+        "utilisation_pct": null,
+        "revenue_rs": 311876,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "17": {
+      "baseline": {
+        "bookings": 4204,
+        "fill_rate_pct": 91.2,
+        "sla_10min_pct_of_completed": 67.1,
+        "sla_10min_pct_of_requests": 61.2,
+        "cancelled_pct": 8.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.9,
+        "utilisation_pct": null,
+        "revenue_rs": 458546,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 4204,
+        "fill_rate_pct": 95.6,
+        "sla_10min_pct_of_completed": 79.3,
+        "sla_10min_pct_of_requests": 75.8,
+        "cancelled_pct": 4.4,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 7.9,
+        "utilisation_pct": null,
+        "revenue_rs": 481271,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 4204,
+        "fill_rate_pct": 96.4,
+        "sla_10min_pct_of_completed": 80.4,
+        "sla_10min_pct_of_requests": 77.6,
+        "cancelled_pct": 3.6,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 7.7,
+        "utilisation_pct": null,
+        "revenue_rs": 485371,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "18": {
+      "baseline": {
+        "bookings": 5086,
+        "fill_rate_pct": 77.7,
+        "sla_10min_pct_of_completed": 41.6,
+        "sla_10min_pct_of_requests": 32.3,
+        "cancelled_pct": 22.3,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 15.1,
+        "utilisation_pct": null,
+        "revenue_rs": 473264,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 5086,
+        "fill_rate_pct": 86.8,
+        "sla_10min_pct_of_completed": 53.7,
+        "sla_10min_pct_of_requests": 46.6,
+        "cancelled_pct": 13.2,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 12.0,
+        "utilisation_pct": null,
+        "revenue_rs": 528440,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 5086,
+        "fill_rate_pct": 97.0,
+        "sla_10min_pct_of_completed": 82.0,
+        "sla_10min_pct_of_requests": 79.6,
+        "cancelled_pct": 3.0,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 7.5,
+        "utilisation_pct": null,
+        "revenue_rs": 590694,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "19": {
+      "baseline": {
+        "bookings": 4630,
+        "fill_rate_pct": 75.0,
+        "sla_10min_pct_of_completed": 37.1,
+        "sla_10min_pct_of_requests": 27.8,
+        "cancelled_pct": 25.0,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 16.0,
+        "utilisation_pct": null,
+        "revenue_rs": 416551,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 4630,
+        "fill_rate_pct": 85.1,
+        "sla_10min_pct_of_completed": 45.6,
+        "sla_10min_pct_of_requests": 38.8,
+        "cancelled_pct": 14.9,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 13.1,
+        "utilisation_pct": null,
+        "revenue_rs": 473273,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 4630,
+        "fill_rate_pct": 96.6,
+        "sla_10min_pct_of_completed": 81.7,
+        "sla_10min_pct_of_requests": 78.9,
+        "cancelled_pct": 3.4,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 7.5,
+        "utilisation_pct": null,
+        "revenue_rs": 537051,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "20": {
+      "baseline": {
+        "bookings": 2901,
+        "fill_rate_pct": 87.1,
+        "sla_10min_pct_of_completed": 56.1,
+        "sla_10min_pct_of_requests": 48.8,
+        "cancelled_pct": 12.9,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 11.5,
+        "utilisation_pct": null,
+        "revenue_rs": 302498,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 2901,
+        "fill_rate_pct": 91.6,
+        "sla_10min_pct_of_completed": 68.2,
+        "sla_10min_pct_of_requests": 62.4,
+        "cancelled_pct": 8.4,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 9.6,
+        "utilisation_pct": null,
+        "revenue_rs": 317935,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 2901,
+        "fill_rate_pct": 95.1,
+        "sla_10min_pct_of_completed": 81.1,
+        "sla_10min_pct_of_requests": 77.1,
+        "cancelled_pct": 4.8,
+        "unfulfilled_pct": 0.0,
+        "avg_arrival_min": 7.7,
+        "utilisation_pct": null,
+        "revenue_rs": 330634,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    },
+    "21": {
+      "baseline": {
+        "bookings": 1243,
+        "fill_rate_pct": 74.3,
+        "sla_10min_pct_of_completed": 84.7,
+        "sla_10min_pct_of_requests": 63.0,
+        "cancelled_pct": 1.5,
+        "unfulfilled_pct": 24.1,
+        "avg_arrival_min": 7.1,
+        "utilisation_pct": null,
+        "revenue_rs": 110031,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "optimised": {
+        "bookings": 1243,
+        "fill_rate_pct": 93.9,
+        "sla_10min_pct_of_completed": 82.2,
+        "sla_10min_pct_of_requests": 77.2,
+        "cancelled_pct": 6.0,
+        "unfulfilled_pct": 0.2,
+        "avg_arrival_min": 7.7,
+        "utilisation_pct": null,
+        "revenue_rs": 138582,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      },
+      "mixed_peak_shifts": {
+        "bookings": 1243,
+        "fill_rate_pct": 82.0,
+        "sla_10min_pct_of_completed": 79.3,
+        "sla_10min_pct_of_requests": 65.0,
+        "cancelled_pct": 9.3,
+        "unfulfilled_pct": 8.8,
+        "avg_arrival_min": 8.5,
+        "utilisation_pct": null,
+        "revenue_rs": 121314,
+        "worker_cost_rs": 0,
+        "contribution_margin_pct": 100.0
+      }
+    }
+  },
+  "example_roster": {
+    "HSR Layout": [
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        13,
+        21
+      ],
+      [
+        13,
+        21
+      ],
+      [
+        13,
+        21
+      ],
+      [
+        13,
+        21
+      ],
+      [
+        13,
+        21
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        15,
+        23
+      ],
+      [
+        15,
+        23
+      ],
+      [
+        15,
+        23
+      ]
+    ],
+    "Electronic City": [
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        13,
+        21
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        15,
+        23
+      ],
+      [
+        15,
+        23
+      ]
+    ]
+  },
+  "example_mixed_roster": {
+    "HSR Layout": [
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        17
+      ],
+      [
+        9,
+        17
+      ],
+      [
+        12,
+        20
+      ],
+      [
+        13,
+        21
+      ],
+      [
+        15,
+        19
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        17,
+        21
+      ],
+      [
+        17,
+        21
+      ],
+      [
+        17,
+        21
+      ],
+      [
+        17,
+        21
+      ],
+      [
+        17,
+        21
+      ],
+      [
+        17,
+        21
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        19,
+        23
+      ]
+    ],
+    "Electronic City": [
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        9,
+        17
+      ],
+      [
+        9,
+        17
+      ],
+      [
+        12,
+        20
+      ],
+      [
+        12,
+        20
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        17,
+        21
+      ],
+      [
+        17,
+        21
+      ],
+      [
+        17,
+        21
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        18,
+        22
+      ]
+    ]
+  },
+  "baseline_example_roster_20": [
+    [
+      7,
+      15
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      14,
+      22
+    ]
+  ],
+  "delta_mixed": {
+    "sla_requests_pp": 13.1,
+    "fill_rate_pp": 6.3,
+    "extra_completed_bookings": 3093,
+    "revenue_uplift_pct": 7.2,
+    "cost_change_pct": -1.0,
+    "margin_pp": 8.7,
+    "avg_arrival_change_min": -1.9
+  },
+  "delta": {
+    "sla_requests_pp": 3.7,
+    "fill_rate_pp": 3.3,
+    "extra_completed_bookings": 1613,
+    "revenue_uplift_pct": 3.7,
+    "utilisation_pp": 2.5,
+    "avg_arrival_change_min": -0.6
+  }
+}
